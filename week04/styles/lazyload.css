@@ -27,7 +27,12 @@ main img {
     max-width: 100%;
     height: auto;
     margin: 1rem auto;
-    animation: fadeFromBlack 1.5s ease-in-out;
+    opacity: 0;
+    filter: brightness(0);
+}
+
+main img.visible {
+    animation: fadeFromBlack 1.5s ease-in-out forwards;
 }
 
 @keyframes fadeFromBlack {
